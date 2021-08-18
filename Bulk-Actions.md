@@ -7,4 +7,4 @@ Package Supports Bulk Actions which enables you to change the Status of a Multip
 
 Below is how the image of the Livewire Component with Bulk Actions appearing on the top right side.
 
-![Preview](http://www.ascsoftwares.com/wp-content/uploads/2021/08/Screenshot-2021-08-18-at-7.43.13-PM.png)
+![Preview](http://www.ascsoftwares.com/wp-content/uploads/2021/08/Screenshot-2021-08-18-at-7.53.17-PM.png)
