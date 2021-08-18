@@ -19,3 +19,7 @@ Please see the below links for various functionalities offered by Tall Crud Gene
 9. [Flash Messages](https://github.com/ascsoftw/tall-crud-generator/wiki/Flash-Messages)
 
 10. [Customize Text](https://github.com/ascsoftw/tall-crud-generator/wiki/Customize-Text)
+
+11. [Bulk Actions](https://github.com/ascsoftw/tall-crud-generator/wiki/Bulk-Actions)
+
+12. [Show/Hide Columns](https://github.com/ascsoftw/tall-crud-generator/wiki/Ability-for-User-to-Show---Hide-Columns-on-Listing)
