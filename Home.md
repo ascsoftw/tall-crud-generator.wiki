@@ -13,3 +13,9 @@ Please see the below links for various functionalities offered by Tall Crud Gene
 6. [Delete Modal](https://github.com/ascsoftw/tall-crud-generator/wiki/Delete-Modal)
 
 7. [Add & Edit Modal](https://github.com/ascsoftw/tall-crud-generator/wiki/Add---Edit-Modal)
+
+8. [BelongsToMany Field in Add & Edit Modal](https://github.com/ascsoftw/tall-crud-generator/wiki/BelongsToMany-Field-in-Add-Edit-Form)
+
+9. [Flash Messages](https://github.com/ascsoftw/tall-crud-generator/wiki/Flash-Messages)
+
+10. [Customize Text](https://github.com/ascsoftw/tall-crud-generator/wiki/Customize-Text)
