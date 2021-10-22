@@ -9,9 +9,9 @@ You can simply install the Package using the following Composer Command:
 
 `composer require ascsoftw/tall-crud-generator`
 
-This way you would be able to access the Package Config Page at URL `/tall-crud-generator`.
+After you have installed the package, you can display the Config Page by including the Livewire Component in any View.
 
-However, if you want that the Package Config Page should use your Application Layout and only certain Users have access to it, then you should install it using _Recommended way of Installation_ as mentioned in the Readme File.
+`@livewire('tall-crud-generator')`
 
 If you are looking for a Video Version of the Installation, please check the following Video on YouTube
 
